@@ -49,7 +49,7 @@ Look it's not my fault Rialta never asked for a name for the guy on the rooftop 
 
 THAT GUY
 
-**Flaw**- Scheming
+**Flaw** - Scheming
 
 You like big, complicated plots. The more convoluted,  the better. In fact, sometimes your schemes are so hard to grasp that your Henchmen screw them up entirely. It’s so hard to find good help these days. 
 
