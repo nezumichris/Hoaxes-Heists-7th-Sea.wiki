@@ -1,6 +1,6 @@
 Welcome to the Hoaxes-Heists-7th-Sea wiki!
 * Locations
-[NPCs](https://github.com/nezumichris/Hoaxes-Heists-7th-Sea/wiki/NPCs)
+* [NPCs](https://github.com/nezumichris/Hoaxes-Heists-7th-Sea/wiki/NPCs)
 * Current Scene Setup
 * Logs
 
