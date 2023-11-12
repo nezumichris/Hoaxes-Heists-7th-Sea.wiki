@@ -30,7 +30,7 @@ You enjoy living in the lap of luxury. Ale is never good enough if you can get f
 
 **Strongest Fate**: Bitch
 
-Co-Mingled Fate: Coins and Staves w/the other coffee shop owners.  Trends show him getting pushed out.
+Co-Mingled Fate: Coins and Staves w/the other coffee shop owners.  Trends show her pushing Raphael out
 
 
 
