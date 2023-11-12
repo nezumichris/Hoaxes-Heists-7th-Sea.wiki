@@ -14,7 +14,7 @@ You exude confidence and composure. This has a tendency to unnerve your opponent
 Baron of this fair barony. Very Tamaki.
 
 **Flaw**: Hedonistic
-You love a good time. You party too much, drink too much, and eat too much. You have trouble resisting an invitation to join someone in a drink and sometimes shirk your duty if offered a more enjoyable time elsewhere. The GM can activate your Hubris in order to get you to relax your guard and
+You love a good time. You party too much, drink too much, and eat too much. You have trouble resisting an invitation to join someone in a drink and sometimes shirk your duty if offered a more enjoyable time elsewhere. The players can activate your Hubris in order to get you to relax your guard and
 have a good time.
 
 **Strongest Fate**: Coins / Staves 
