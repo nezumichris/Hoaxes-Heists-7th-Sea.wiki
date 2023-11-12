@@ -49,12 +49,12 @@ Look it's not my fault Rialta never asked for a name for the guy on the rooftop 
 
 THAT GUY
 
-**Flaw **- Scheming
+**Flaw**- Scheming
 
 You like big, complicated plots. The more convoluted,  the better. In fact, sometimes your schemes are so hard to grasp that your Henchmen screw them up entirely. It’s so hard to find good help these days. 
 
 The players can activate your Flaw in order to prevent you from doing things the easy way. It’s not enough to kill an enemy; you have to lower him into a deadly maze, complete with lethal trap
 
 
-**Wiles **- Fanatical
+**Wiles**- Fanatical
 Your cause means everything to you. Death is acceptable  if it helps you accomplish your goals. The most dangerous man in the world is the man who isn’t afraid to die. You may activate your Wile in order to ignore your injuries for one Phase
