@@ -25,7 +25,8 @@ Rialta's Arch-Rival's daughter.
 **Extravagant**
 You enjoy living in the lap of luxury. Ale is never good enough if you can get fine wine instead. You aren’t happy with anything less than the finest room in the inn. The players can activate your Flaw in order to get you to focus on your own comfort instead of your job or plans.
 
-**Fate**: Bitch
+**Strongest Fate**: Bitch
+
 Co-Mingled Fate: Coins and Staves w/the other coffee shop owners.  Trends show him getting pushed out.
 
 
