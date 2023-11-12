@@ -43,5 +43,5 @@ Tall woman with long curly hair and a rapier by her side. Louis' bodyguard
 ## Hugo Gauthier
 Mid 20's priest, seems to be a bit more progressive. 
 
-#Inquisition
+# Inquisition
 Look it's not my fault Rialta never asked for a name for the guy on the rooftop targeting Valeria. 
