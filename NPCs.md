@@ -2,11 +2,12 @@
 
 ## **Omar**:
 Merchant of the Crescent Empire. Physically imposing. Quiet demeanor. 
-**Wile**: Commanding:
+
+### **Wile**: Commanding
 You exude confidence and composure. This has a tendency to unnerve your opponents, since they feel that you must know something they don’t. You may activate your Wile to gain a Fear Rating of 1 for one Scene.
 
-Strongest Fate: Coins 
-Co-Mingled Fate: Coins and Staves w/the other coffee shop owners
+**Strongest Fate**: Coins 
+**Co-Mingled Fate**: Coins and Staves w/the other coffee shop owners
 
 
 ## **Raphael**:
